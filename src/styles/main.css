@@ -1,0 +1,86 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #f093fb, #f5576c);
+    margin: 0;
+}
+
+.app {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    backdrop-filter: blur(10px);
+    color: #fff;
+    width: 350px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+
+.password-input label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.password-input input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+.generate-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #ff8a00;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.generate-button:hover {
+    transform: scale(1.1);
+    background: #e52e71;
+}
+
+.password-display {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.password-display input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem;
+}
+
+.password-display button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    background: #6a11cb;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.password-display button:hover {
+    background: #2575fc;
+}
